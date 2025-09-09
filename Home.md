@@ -1,4 +1,4 @@
-Welcome to the client wiki!
+Welcome to the Stacky Front-end wiki!
 
 Useful Links:
 
@@ -7,4 +7,3 @@ Useful Links:
 - [Figma Mock Data](https://docs.google.com/spreadsheets/d/1Ab1WulZcMqXp6XhGHKQgkEZ7a1hkpfr3XBIcH4514tU)
 - [Heuristic Evaluation](https://docs.google.com/spreadsheets/d/1MYWOHRwPCfUJizNXwPlI4NhFrVWruhpsAeLVHsU3O_E/edit?gid=366814595#gid=366814595)
 - [Figma](https://www.figma.com/design/2wWI8hXGHUoRPSxZc4YsDH/STACKY?node-id=0-1&p=f&t=gLiwUqdd5eVPnKSq-0)
-- 
