@@ -1,1 +1,1 @@
-Placeholder
+You need a .env file to get the application running in dev. Contact Kenan Rustamov for the file.
